@@ -1,0 +1,2 @@
+# Das Labor prüft die Dateiinhalte bytegenau, auch nach einem Windows-Checkout.
+* text=auto eol=lf

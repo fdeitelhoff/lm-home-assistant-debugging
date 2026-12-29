@@ -1,0 +1,56 @@
+# Eigene Laborinstanz. Keine automatische Geräteerkennung per default_config.
+homeassistant:
+  name: LM Flurlicht Testlabor
+  time_zone: Europe/Berlin
+  unit_system: metric
+  language: de
+  country: DE
+
+# Das Frontend lädt auch Onboarding, Einstellungen, REST- und WebSocket-API.
+frontend:
+history:
+logbook:
+recorder:
+  purge_keep_days: 2
+  include:
+    entities:
+      - input_boolean.bewegung
+      - input_number.helligkeit
+      - input_boolean.flurlicht
+      - automation.lm_flurlicht_single
+      - automation.lm_flurlicht_restart
+      - automation.lm_flurlicht_queued
+      - automation.lm_flurlicht_parallel
+
+input_boolean:
+  bewegung:
+    name: Bewegung
+    icon: mdi:motion-sensor
+    initial: false
+  flurlicht:
+    name: Flurlicht
+    icon: mdi:lightbulb
+    initial: false
+
+input_number:
+  helligkeit:
+    name: Helligkeit
+    min: 0
+    max: 1000
+    step: 1
+    initial: 80
+    unit_of_measurement: lx
+    icon: mdi:brightness-6
+    mode: box
+
+# Nur die Gesamtliste laden. Die Dateien in varianten/ sind Einzelauszüge.
+automation: !include automations.yaml
+
+lovelace:
+  dashboards:
+    lm-flurlicht:
+      mode: yaml
+      title: Flurlicht
+      icon: mdi:lightbulb-auto
+      show_in_sidebar: true
+      filename: dashboard.yaml

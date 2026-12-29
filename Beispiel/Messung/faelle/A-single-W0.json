@@ -1,0 +1,179 @@
+{
+  "id": "A-single-W0",
+  "serie": "A",
+  "modus": "single",
+  "test": "W0",
+  "lux": 10,
+  "hypothese": "aus nach 10 s",
+  "status": "OK",
+  "fehler": [],
+  "start": "2026-12-29T10:35:19.366822+00:00",
+  "frist_erfuellt": false,
+  "messung": {
+    "bezug": "2026-12-29T10:35:19.367312+00:00",
+    "licht_s": [
+      [
+        "on",
+        0.00025
+      ],
+      [
+        "off",
+        10.003483
+      ]
+    ],
+    "impulsabstand_s": 5.004504
+  },
+  "traces": {
+    "status": "ok",
+    "runs": [
+      {
+        "start": "2026-12-29T10:35:19.367367+00:00",
+        "finish": "2026-12-29T10:35:29.371535+00:00",
+        "state": "stopped",
+        "script_execution": "finished",
+        "last_step": "action/2",
+        "steps": [
+          {
+            "path": "trigger/0",
+            "timestamp": "2026-12-29T10:35:19.367386+00:00",
+            "result": null
+          },
+          {
+            "path": "condition/0",
+            "timestamp": "2026-12-29T10:35:19.367400+00:00",
+            "result": true
+          },
+          {
+            "path": "condition/0/entity_id/0",
+            "timestamp": "2026-12-29T10:35:19.367413+00:00",
+            "result": true
+          },
+          {
+            "path": "action/0",
+            "timestamp": "2026-12-29T10:35:19.367476+00:00",
+            "result": null
+          },
+          {
+            "path": "action/1",
+            "timestamp": "2026-12-29T10:35:19.367594+00:00",
+            "result": null
+          },
+          {
+            "path": "action/2",
+            "timestamp": "2026-12-29T10:35:29.369939+00:00",
+            "result": null
+          }
+        ]
+      },
+      {
+        "start": "2026-12-29T10:35:24.372013+00:00",
+        "finish": "2026-12-29T10:35:24.372499+00:00",
+        "state": "stopped",
+        "script_execution": "failed_single",
+        "last_step": "condition/0/entity_id/0",
+        "steps": [
+          {
+            "path": "trigger/0",
+            "timestamp": "2026-12-29T10:35:24.372076+00:00",
+            "result": null
+          },
+          {
+            "path": "condition/0",
+            "timestamp": "2026-12-29T10:35:24.372113+00:00",
+            "result": true
+          },
+          {
+            "path": "condition/0/entity_id/0",
+            "timestamp": "2026-12-29T10:35:24.372136+00:00",
+            "result": true
+          }
+        ]
+      }
+    ],
+    "not_triggered": []
+  },
+  "anfang": {
+    "input_boolean.bewegung": "off",
+    "input_boolean.flurlicht": "off",
+    "input_number.helligkeit": "10.0",
+    "automation.lm_flurlicht_single": "on",
+    "automation.lm_flurlicht_restart": "off",
+    "automation.lm_flurlicht_queued": "off",
+    "automation.lm_flurlicht_parallel": "off"
+  },
+  "ende_zustand": {
+    "input_boolean.bewegung": "off",
+    "input_boolean.flurlicht": "off",
+    "input_number.helligkeit": "10.0",
+    "automation.lm_flurlicht_single": "on",
+    "automation.lm_flurlicht_restart": "off",
+    "automation.lm_flurlicht_queued": "off",
+    "automation.lm_flurlicht_parallel": "off"
+  },
+  "aktiv_am_ende": 0,
+  "ende": "2026-12-29T10:35:35.885367+00:00",
+  "ereignisse": [
+    {
+      "zeit": "2026-12-29T10:35:19.367312+00:00",
+      "ziel": "input_boolean.bewegung",
+      "von": "off",
+      "nach": "on"
+    },
+    {
+      "zeit": "2026-12-29T10:35:19.367562+00:00",
+      "ziel": "input_boolean.flurlicht",
+      "von": "off",
+      "nach": "on"
+    },
+    {
+      "zeit": "2026-12-29T10:35:19.968298+00:00",
+      "ziel": "input_boolean.bewegung",
+      "von": "on",
+      "nach": "off"
+    },
+    {
+      "zeit": "2026-12-29T10:35:24.371816+00:00",
+      "ziel": "input_boolean.bewegung",
+      "von": "off",
+      "nach": "on"
+    },
+    {
+      "zeit": "2026-12-29T10:35:24.971457+00:00",
+      "ziel": "input_boolean.bewegung",
+      "von": "on",
+      "nach": "off"
+    },
+    {
+      "zeit": "2026-12-29T10:35:29.370795+00:00",
+      "ziel": "input_boolean.flurlicht",
+      "von": "on",
+      "nach": "off"
+    }
+  ],
+  "befehle": [
+    {
+      "zeit": "2026-12-29T10:35:19.366834+00:00",
+      "ziel": "input_boolean.bewegung",
+      "aktion": "input_boolean/turn_on",
+      "daten": {}
+    },
+    {
+      "zeit": "2026-12-29T10:35:19.966996+00:00",
+      "ziel": "input_boolean.bewegung",
+      "aktion": "input_boolean/turn_off",
+      "daten": {}
+    },
+    {
+      "zeit": "2026-12-29T10:35:24.367664+00:00",
+      "ziel": "input_boolean.bewegung",
+      "aktion": "input_boolean/turn_on",
+      "daten": {}
+    },
+    {
+      "zeit": "2026-12-29T10:35:24.967409+00:00",
+      "ziel": "input_boolean.bewegung",
+      "aktion": "input_boolean/turn_off",
+      "daten": {}
+    }
+  ]
+}

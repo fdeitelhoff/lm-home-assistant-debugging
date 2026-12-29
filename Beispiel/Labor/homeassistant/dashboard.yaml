@@ -1,0 +1,48 @@
+title: Flurlicht
+views:
+  - title: Flurlicht
+    path: versuch
+    type: panel
+    cards:
+      - type: vertical-stack
+        cards:
+          - type: grid
+            columns: 2
+            square: false
+            cards:
+              - type: entities
+                title: Flurbeleuchtung
+                show_header_toggle: false
+                state_color: true
+                entities:
+                  - entity: input_number.helligkeit
+                  - entity: input_boolean.bewegung
+                  - entity: input_boolean.flurlicht
+                    type: simple-entity
+                  - type: section
+                    label: Schaltschwelle unter 30 lx · Leuchtdauer 10 s
+              - type: entities
+                title: Ausführungsmodus
+                show_header_toggle: false
+                state_color: true
+                entities:
+                  - entity: automation.lm_flurlicht_single
+                    name: Single
+                    type: simple-entity
+                  - entity: automation.lm_flurlicht_restart
+                    name: Restart
+                    type: simple-entity
+                  - entity: automation.lm_flurlicht_queued
+                    name: Queued
+                    type: simple-entity
+                  - entity: automation.lm_flurlicht_parallel
+                    name: Parallel
+                    type: simple-entity
+          - type: history-graph
+            title: Bewegung und Licht
+            hours_to_show: 1
+            entities:
+              - entity: input_boolean.bewegung
+                name: Bewegung
+              - entity: input_boolean.flurlicht
+                name: Flurlicht

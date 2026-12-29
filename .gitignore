@@ -1,0 +1,14 @@
+# Lokale Zugänge, Laufzeitdaten und Ergebnisse
+.labor/
+.venv/
+.env
+.env.*
+ergebnisse/
+Rueckgabe-*.zip
+*.log
+
+# Python und lokale Gegenprobe aus der Anleitung
+__pycache__/
+*.py[cod]
+.pytest_cache/
+Beispiel/Messung/test_single.py

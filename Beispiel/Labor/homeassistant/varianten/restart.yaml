@@ -1,0 +1,23 @@
+- id: lm_flurlicht_restart
+  alias: LM Flurlicht Restart
+  initial_state: false
+  triggers:
+    - trigger: state
+      entity_id: input_boolean.bewegung
+      from: "off"
+      to: "on"
+  conditions:
+    - condition: numeric_state
+      entity_id: input_number.helligkeit
+      below: 30
+  actions:
+    - action: input_boolean.turn_on
+      target:
+        entity_id: input_boolean.flurlicht
+    - delay: "00:00:10"
+    - action: input_boolean.turn_off
+      target:
+        entity_id: input_boolean.flurlicht
+  mode: restart
+  trace:
+    stored_traces: 80

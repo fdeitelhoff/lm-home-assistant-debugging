@@ -1,0 +1,15 @@
+services:
+  flurlicht:
+    image: ghcr.io/home-assistant/home-assistant:2026.12.3
+    restart: "no"
+    environment:
+      TZ: Europe/Berlin
+    ports:
+      - "127.0.0.1:18123:8123"
+    volumes:
+      - type: bind
+        source: ./.labor/config
+        target: /config
+        bind:
+          create_host_path: false
+    stop_grace_period: 30s
